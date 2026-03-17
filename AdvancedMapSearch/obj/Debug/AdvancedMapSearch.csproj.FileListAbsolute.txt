@@ -1,0 +1,17 @@
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\obj\Debug\AdvancedMapSearch.csproj.AssemblyReference.cache
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\obj\Debug\AdvancedMapSearch.csproj.CoreCompileInputs.cache
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\AdvancedMapSearch.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\AdvancedMapSearch.pdb
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\Assembly-CSharp.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\IL.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\Ionic.Zip.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\Unity.TextMeshPro.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\UnityEngine.CoreModule.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\UnityEngine.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\UnityEngine.ImageConversionModule.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\UnityEngine.IMGUIModule.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\UnityEngine.TextRenderingModule.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\bin\Debug\UnityEngine.UI.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\obj\Debug\Advanced.A67C34F3.Up2Date
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\obj\Debug\AdvancedMapSearch.dll
+H:\Dateien\Dokumente\Repos\AdvancedMapSearch\AdvancedMapSearch\obj\Debug\AdvancedMapSearch.pdb
